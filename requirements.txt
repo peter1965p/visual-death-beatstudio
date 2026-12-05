@@ -1,2 +1,4 @@
 numpy
 PyQt6
+pyworld
+setuptools<81

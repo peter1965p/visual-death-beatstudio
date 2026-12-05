@@ -30,7 +30,10 @@ class Pattern:
     @classmethod
     def laden(cls, pfad):
         with open(pfad, encoding="utf-8") as f:
-            d = json.load(f)
+            return cls.aus_dict(json.load(f))
+
+    @classmethod
+    def aus_dict(cls, d):
         p = cls(bpm=min(220, max(60, int(d["bpm"]))))
         for name, s in d["spuren"].items():
             if name in p.spuren:
