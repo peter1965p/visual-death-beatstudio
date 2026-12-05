@@ -26,3 +26,7 @@ Sucht beim Start und per Knopf „⟳“ nach neuen Releases, eingespielt wird e
 Hörprobe: `.venv/bin/python -m examples.stille_nacht`, dann `exports/stille-nacht/song.vdbs` in BeatStudio öffnen.
 Eigener Text: Knopf „🎤 Text singen“. Claude (Abo) komponiert Noten und Akkorde, gesungen wird lokal.
 Ergebnis (Projekt, MP3, Einzelspuren) liegt in `~/Musik/BeatStudio/`. Benötigt espeak-ng.
+
+## Lizenz
+
+MIT, siehe `LICENSE`. Eingebundene Bibliotheken (u. a. PyQt6, GPL) stehen unter ihren eigenen Lizenzen.
