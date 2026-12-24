@@ -13,3 +13,6 @@ git archive --format=tar.gz --prefix=VisualDeathBeatStudio/ -o "$D/VisualDeathBe
 git tag "v$V"
 git push -q origin HEAD "v$V"
 gh release create "v$V" --title "Visual Death BeatStudio $V" --notes-file "$NOTIZEN" "$D/VisualDeathBeatStudio-Linux.tar.gz" "$D/SHA256SUMS.txt"
+
+# Versionsliste auf vd-downloads aktualisieren (die Programme lesen sie statt der GitHub-API)
+sh "$HOME/Dev/visual-death/tools/versionen-veroeffentlichen.sh" || echo "Hinweis: Versionsliste nicht aktualisiert (sh ~/Dev/visual-death/tools/versionen-veroeffentlichen.sh nachholen)" >&2
